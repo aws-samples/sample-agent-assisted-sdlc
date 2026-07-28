@@ -23,6 +23,6 @@
     "aws-cdk-lib": "^2.255.0",
     "cdk-nag": "^2.38.2",
     "constructs": "^10.5.0",
-    "js-yaml": "^4.1.1"
+    "js-yaml": "^4.3.0"
   }
 }
